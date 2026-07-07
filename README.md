@@ -1,6 +1,6 @@
-# 📊 Student Performance Analysis Dashboard
+# 📊 Student Performance Analysis 
 
-A menu-driven Student Performance Analysis Dashboard built using Python and Pandas.
+A menu-driven Student Performance Analysis  built using Python and Pandas.
 
 ## 🚀 Features
 
