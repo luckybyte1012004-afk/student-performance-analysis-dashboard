@@ -23,7 +23,7 @@ A menu-driven Student Performance Analysis  built using Python and Pandas.
 ## ▶️ How to Run
 
 ```bash
-python projectstudentperformanceanalysisdashboard.py
+python projectstudentperformanceanalysis.py
 ```
 
 ## 👨‍💻 Author
